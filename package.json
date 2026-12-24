@@ -1,0 +1,42 @@
+{
+  "name": "dsh-personalization",
+  "version": "1.1.0",
+  "private": true,
+  "license": "MIT",
+  "author": "Thalassa (12yierye)",
+  "homepage": "https://github.com/12yierye/personalization#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/12yierye/personalization.git"
+  },
+  "bugs": {
+    "url": "https://github.com/12yierye/personalization/issues"
+  },
+  "description": "DSH plugin: page background and per-component transparency for the DSH Web GUI.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
